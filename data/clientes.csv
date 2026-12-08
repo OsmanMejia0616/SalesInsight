@@ -1,0 +1,101 @@
+﻿id_cliente,nombre,ciudad,fecha_registro
+1001,Carlos Cruz,Comayagua,2025-11-04
+1002,Luis Rivera,La Ceiba,2025-08-07
+1003,Daniel Cruz,San Pedro Sula,2025-02-06
+1004,Carlos Mejía,Puerto Cortés,2025-10-24
+1005,María López,Choloma,2025-04-18
+1006,Valeria Pineda,La Ceiba,2025-04-19
+1007,Camila Cruz,Tegucigalpa,2025-03-23
+1008,Camila Cruz,San Pedro Sula,2024-11-27
+1009,Valeria Martínez,San Pedro Sula,2025-10-09
+1010,Gabriela Rivera,Comayagua,2024-10-06
+1011,Valeria García,Tegucigalpa,2024-12-09
+1012,María Pineda,San Pedro Sula,2024-12-31
+1013,Andrés Mejía,San Pedro Sula,2025-01-20
+1014,Sofía Cruz,Tegucigalpa,2024-11-22
+1015,Valeria Rivera,San Pedro Sula,2024-10-08
+1016,Daniel Martínez,Choloma,2025-06-29
+1017,Carlos Flores,Choloma,2025-10-23
+1018,Gabriela López,La Ceiba,2024-11-18
+1019,Gabriela Cruz,Tegucigalpa,2025-01-27
+1020,José Mejía,Tegucigalpa,2025-04-21
+1021,Carlos Cruz,Tegucigalpa,2025-10-07
+1022,Camila García,Tegucigalpa,2025-07-05
+1023,Ana Pineda,San Pedro Sula,2025-08-03
+1024,Daniel Pineda,San Pedro Sula,2025-05-21
+1025,Camila Cruz,San Pedro Sula,2025-03-16
+1026,Andrés Martínez,Tegucigalpa,2024-12-19
+1027,Sofía Rivera,San Pedro Sula,2025-09-11
+1028,Daniel López,San Pedro Sula,2025-08-18
+1029,Valeria Martínez,San Pedro Sula,2024-10-11
+1030,Camila Mejía,Tegucigalpa,2025-07-14
+1031,Miguel Mejía,San Pedro Sula,2024-11-03
+1032,Sofía Pineda,Comayagua,2025-07-23
+1033,Sofía García,Tegucigalpa,2025-08-27
+1034,Gabriela García,San Pedro Sula,2024-11-22
+1035,Ana Rivera,Tegucigalpa,2025-03-23
+1036,Andrés Martínez,San Pedro Sula,2024-11-19
+1037,Daniel Martínez,Puerto Cortés,2025-05-15
+1038,Camila Rivera,Tegucigalpa,2025-10-07
+1039,José Martínez,Choloma,2024-11-02
+1040,Valeria Mejía,San Pedro Sula,2025-03-09
+1041,Miguel Rivera,Tegucigalpa,2025-10-25
+1042,Carlos Cruz,Tegucigalpa,2025-01-29
+1043,Luis Mejía,Comayagua,2024-11-22
+1044,Carlos García,Tegucigalpa,2025-04-14
+1045,Andrés Cruz,Tegucigalpa,2025-04-22
+1046,Daniel Cruz,San Pedro Sula,2025-06-23
+1047,Gabriela Rivera,San Pedro Sula,2025-02-03
+1048,Gabriela García,Tegucigalpa,2025-10-18
+1049,María Mejía,Tegucigalpa,2025-04-27
+1050,Luis Martínez,San Pedro Sula,2025-01-23
+1051,Andrés Martínez,Choloma,2025-10-20
+1052,Andrés López,Comayagua,2025-10-05
+1053,Andrés Cruz,San Pedro Sula,2025-04-18
+1054,Andrés Mejía,Tegucigalpa,2024-10-10
+1055,Daniel Mejía,San Pedro Sula,2025-05-27
+1056,José Cruz,La Ceiba,2025-05-11
+1057,Valeria Rivera,San Pedro Sula,2024-11-29
+1058,Valeria Flores,Tegucigalpa,2025-06-11
+1059,Ana Martínez,La Ceiba,2025-09-02
+1060,María López,Choloma,2024-11-12
+1061,Daniel Mejía,San Pedro Sula,2025-07-17
+1062,Luis Rivera,Comayagua,2024-11-26
+1063,Gabriela Flores,San Pedro Sula,2025-07-27
+1064,Ana Cruz,San Pedro Sula,2025-03-17
+1065,Valeria Mejía,Tegucigalpa,2024-10-03
+1066,Valeria Flores,San Pedro Sula,2025-10-22
+1067,Carlos Flores,Choloma,2024-12-06
+1068,Andrés García,Choloma,2025-05-27
+1069,Luis López,San Pedro Sula,2024-12-12
+1070,Sofía Rivera,Puerto Cortés,2025-10-09
+1071,Miguel Martínez,San Pedro Sula,2025-07-23
+1072,José Rivera,Tegucigalpa,2025-08-18
+1073,Miguel Cruz,San Pedro Sula,2025-03-22
+1074,Ana Martínez,Comayagua,2025-04-05
+1075,Andrés López,San Pedro Sula,2025-06-11
+1076,Gabriela García,San Pedro Sula,2025-08-10
+1077,Miguel García,Tegucigalpa,2025-09-04
+1078,Daniel Mejía,Puerto Cortés,2024-10-08
+1079,Carlos Flores,Comayagua,2025-06-23
+1080,Valeria Cruz,La Ceiba,2024-11-13
+1081,Miguel Mejía,Comayagua,2025-01-24
+1082,Sofía Rivera,Comayagua,2025-08-28
+1083,Daniel Cruz,Tegucigalpa,2025-01-09
+1084,José Martínez,San Pedro Sula,2025-08-15
+1085,Sofía López,Choloma,2025-04-04
+1086,Carlos López,Tegucigalpa,2025-01-02
+1087,Andrés Mejía,San Pedro Sula,2025-02-11
+1088,Camila Rivera,San Pedro Sula,2025-05-01
+1089,Camila Martínez,La Ceiba,2025-08-03
+1090,Gabriela Flores,San Pedro Sula,2025-05-31
+1091,Miguel Martínez,Comayagua,2025-10-09
+1092,Daniel Mejía,San Pedro Sula,2025-09-13
+1093,Daniel Rivera,San Pedro Sula,2025-07-29
+1094,Carlos Rivera,Choloma,2025-05-30
+1095,María García,San Pedro Sula,2025-01-24
+1096,Camila Mejía,San Pedro Sula,2025-03-15
+1097,Luis García,Tegucigalpa,2024-11-17
+1098,Miguel López,Comayagua,2025-02-27
+1099,Sofía López,San Pedro Sula,2025-10-06
+1100,Sofía Pineda,San Pedro Sula,2025-03-20

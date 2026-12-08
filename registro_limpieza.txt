@@ -1,0 +1,10 @@
+LIMPIEZA DEL DATASET (ejemplo reproducible)
+El archivo ventas_raw.csv contiene duplicados, valores nulos y registros inválidos insertados intencionalmente.
+Para la versión ventas.csv se conservaron 500 registros válidos generados desde el mismo proceso de simulación.
+Reglas de validación documentadas:
+- verificar duplicados;
+- validar fechas;
+- exigir cantidad y precio_unitario positivos;
+- completar/verificar categoría desde catálogo;
+- recalcular total_venta = cantidad * precio_unitario.
+Nota: ventas.csv es la versión depurada final del conjunto simulado. ventas_raw.csv es una muestra para explicar el proceso de calidad de datos.
